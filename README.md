@@ -1,0 +1,1 @@
+TransitBQ es un proyecto que busca mejorar la experiencia del transporte público mediante una plataforma digital que permite a los usuarios consultar rutas, planificar sus viajes y acceder a información útil de forma rápida y sencilla, haciendo la movilidad más eficiente y accesible.
